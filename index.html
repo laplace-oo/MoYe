@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; frame-src 'none'"><title>墨页</title><link rel="stylesheet" href="vendor/package/dist/index.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="themes.css"><header>
+  <button id="menuButton" class="orbit" aria-label="打开菜单" aria-haspopup="dialog" aria-controls="menuPage" title="打开菜单"><svg width="13.333333" height="13.333333" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.5"/><circle class="core" cx="10" cy="10" r="5"/></svg></button>
+  
+<span id="caption"></span></header>
+<dialog id="menuPage" aria-labelledby="menuTitle" closedby="any">
+  <button id="menuBack" class="orbit" aria-pressed="true" aria-label="收起菜单" title="收起菜单"><svg width="13.333333" height="13.333333" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.5"/><circle class="core" cx="10" cy="10" r="5"/></svg></button>
+  <nav aria-label="主菜单">
+    <h1 id="menuTitle">菜单</h1>
+    <button data-a="new">新建文档 <kbd>Ctrl N</kbd></button>
+    <button data-a="open">打开文件 <kbd>Ctrl O</kbd></button>
+    <button data-a="save">保存 <kbd>Ctrl S</kbd></button>
+    <button data-a="as">另存为 <kbd>Ctrl Shift S</kbd></button>
+    <hr>
+    <button data-cmd="outline">文档大纲</button>
+    <button data-keys>快捷键</button>
+    <button data-cmd="theme">主题</button><button data-cmd="prefs">偏好设置</button>
+  </nav>
+</dialog>
+<main><aside hidden><div class="sidebar-heading"><h2>文档大纲</h2><button id="sidebarClose" aria-label="关闭侧栏" title="关闭侧栏">×</button></div><div id="outline"></div></aside><article><div id="editor"></div></article></main><footer><button id="modeButton" class="orbit" aria-label="源码模式" aria-pressed="false" title="切换编辑模式 (Ctrl+/)"><svg width="13.333333" height="13.333333" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.5"/><circle class="core" cx="10" cy="10" r="5"/></svg></button><span id="count">0 字</span></footer><script src="vendor/package/dist/js/icons/ant.js" id="vditorIconScript"></script><script src="vendor/package/dist/index.min.js"></script><script src="ui.js"></script><script src="panels.js"></script><script src="shortcuts.js"></script><script src="vendor/package/dist/js/highlight.js/highlight.min.js"></script><script src="source-view.js"></script><script src="themes.js"></script><script src="interface.js"></script></html>
+
+
+
+
+
+
+
+

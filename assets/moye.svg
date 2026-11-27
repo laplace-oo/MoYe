@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+<title>墨页 MY</title>
+<defs>
+ <linearGradient id="flame" x2="1" y2=".8"><stop stop-color="#ffcf21"/><stop offset=".45" stop-color="#ff682a"/><stop offset="1" stop-color="#ff237d"/></linearGradient>
+ <linearGradient id="iris" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#ff2fa4"/><stop offset=".53" stop-color="#ab39ff"/><stop offset="1" stop-color="#4145ff"/></linearGradient>
+</defs>
+<path d="M4 32 42 3 102 10 122 43 87 84 19 93Z" fill="url(#flame)"/>
+<path d="m19 93 51-67 50 8 5 54-33 37-65-9Z" fill="url(#iris)"/>
+<path d="m4 32 24 19-9 42-16-9Z" fill="#ff8033"/>
+<path fill="#111114" d="M24 24h80v80H24z"/>
+<g fill="#fff">
+ <path stroke="#fff" stroke-width="1.5" stroke-linejoin="round" paint-order="stroke" transform="translate(33 33) scale(0.31316014468924697) translate(-8.0078125 70.01953125)" d="M87.79-70.02L87.79 0L72.22 0L72.22-41.89Q72.22-48.68 72.80-56.88L72.80-56.88L72.41-56.88Q71.19-50.44 70.21-47.61L70.21-47.61L53.81 0L40.92 0L24.22-47.12Q23.54-49.02 22.02-56.88L22.02-56.88L21.58-56.88Q22.22-46.53 22.22-38.72L22.22-38.72L22.22 0L8.01 0L8.01-70.02L31.10-70.02L45.41-28.52Q47.12-23.54 47.90-18.51L47.90-18.51L48.19-18.51Q49.51-24.32 50.98-28.61L50.98-28.61L65.28-70.02L87.79-70.02ZM139.79-70.02L156.49-70.02L133.69-24.90L133.69 0L117.92 0L117.92-24.61L95.70-70.02L113.72-70.02L125-43.90Q125.29-43.16 126.61-38.18L126.61-38.18L126.81-38.18Q127.44-41.70 128.32-43.70L128.32-43.70L139.79-70.02Z"/>
+ <path d="M33 88h32v6H33z"/>
+</g>
+</svg>
+

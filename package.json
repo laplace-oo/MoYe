@@ -1,0 +1,13 @@
+{
+  "name": "moye",
+  "productName": "墨页",
+  "version": "1.0.0",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.5.0"
+  }
+}
